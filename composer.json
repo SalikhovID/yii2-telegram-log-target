@@ -1,0 +1,32 @@
+{
+    "name": "salikhov/yii2-telegram-log-target",
+    "description": "Yii2 log target that sends error notifications to Telegram",
+    "type": "yii2-extension",
+    "keywords": [
+        "yii2",
+        "telegram",
+        "logging",
+        "error-notification",
+        "monitoring"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Salikhov"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "yiisoft/yii2": "~2.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Salikhov\\TelegramLogTarget\\": "src/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.0.x-dev"
+        }
+    }
+}
